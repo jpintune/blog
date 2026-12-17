@@ -10,7 +10,7 @@
   <rights>All rights reserved 2026, Japan Microsoft Intune Support Team</rights>
   <subtitle>日本マイクロソフトの Microsoft Intune に関するサポート情報のブログです。</subtitle>
   <title>Japan Microsoft Intune Support Team Blog</title>
-  <updated>2026-12-17T07:52:07.652Z</updated>
+  <updated>2026-12-17T07:59:54.548Z</updated>
   <entry>
     <author>
       <name>Japan Microsoft Intune Support Team</name>
@@ -39,7 +39,7 @@
 <p>なお、本記事では Microsoft Intune に限らず、セキュリティ関連製品についても記載しております。Microsoft Entra ID や Microsoft Defender をはじめとするセキュリティ製品をご利用のお客様も、ぜひご利用ください。</p>]]>
     </summary>
     <title>よりスムーズな問題解決のために - お問い合わせ前に役立つ公開情報</title>
-    <updated>2026-12-17T07:52:07.652Z</updated>
+    <updated>2026-12-17T07:59:54.548Z</updated>
   </entry>
   <entry>
     <author>
@@ -60,7 +60,7 @@
 <p>Intune で管理するデバイスの OS は、Windows、iOS&#x2F;iPadOS、macOS、Android と、それぞれ新しいバージョンが定期的にリリースされます。そのため、「この OS]]>
     </summary>
     <title>Intune のサポート対象 OS とライフサイクルの考え方 (Windows / Apple / Android)</title>
-    <updated>2026-12-17T07:52:07.652Z</updated>
+    <updated>2026-12-17T07:59:54.548Z</updated>
   </entry>
   <entry>
     <author>
@@ -79,7 +79,7 @@
 <p>Android デバイスの管理を始める際に、最初に迷われるポイントが「登録方法の選択」です。Android には登録方法が複数あり、さらに Google 社独自の用語 (仕事用プロファイル、フル マネ]]>
     </summary>
     <title>Intune で Android デバイスを管理する時の登録方法の選び方</title>
-    <updated>2026-12-17T07:52:07.646Z</updated>
+    <updated>2026-12-17T07:59:54.544Z</updated>
   </entry>
   <entry>
     <author>
@@ -97,7 +97,7 @@
 <p>Intune は近年、大規模なお客様にもご利用いただく機会が増えてきました。複数の関連会社や複数の拠点の管理者が、1 つの Intune テナントを共同で管理するような環境も、めずらしくありません。<]]>
     </summary>
     <title>大規模な Intune 環境で管理者の権限を適切に分ける。ロール・スコープ タグ・スコープ グループ・複数管理者承認の使いどころ</title>
-    <updated>2026-12-17T07:52:07.645Z</updated>
+    <updated>2026-12-17T07:59:54.543Z</updated>
   </entry>
   <entry>
     <author>
@@ -116,7 +116,7 @@
 <p>オンプレミスの Active Directory で長く運用してきた Windows デバイスを、Intune でも管理していきたい。そんなときに多くのお客様が選ばれるのが、<strong>Hybri]]>
     </summary>
     <title>Hybrid Entra Join 環境で Intune 登録が行われないときの確認ポイント</title>
-    <updated>2026-12-17T07:52:07.645Z</updated>
+    <updated>2026-12-17T07:59:54.543Z</updated>
   </entry>
   <entry>
     <author>
@@ -135,7 +135,7 @@
 <p>前回は、Hybrid Entra Join (Microsoft Entra ハイブリッド参加) 環境でグループ ポリシーによる自動登録がうまくいかないときに、<strong>「どこを、どの順番で確認]]>
     </summary>
     <title>Hybrid Entra Join 環境で Intune 登録が行われないとき ― エラー コード別のトラブルシューティング</title>
-    <updated>2026-12-17T07:52:07.645Z</updated>
+    <updated>2026-12-17T07:59:54.543Z</updated>
   </entry>
   <entry>
     <author>
@@ -154,7 +154,7 @@
 <p>Intune はもともとモバイル デバイスの管理 (MDM) を出発点としたサービスですが、近年ではこれまでオンプレミスの仕組みで管理されてきた Windows デバイスを、Intune へ移行して運]]>
     </summary>
     <title>回線の逼迫を防ぐために。Intune から Win32 アプリを配布するときのネットワーク負荷を抑えるコツ</title>
-    <updated>2026-12-17T07:52:07.644Z</updated>
+    <updated>2026-12-17T07:59:54.542Z</updated>
   </entry>
   <entry>
     <author>
@@ -173,7 +173,7 @@
 <p>日々 Intune を活用してデバイス管理を進めていただき、ありがとうございます。今回は、以前ご紹介した「Intune と Windows の役割分担」の iOS&#x2F;iPadOS 版として、I]]>
     </summary>
     <title>Intune のトラブル解決が早くなる。知っておきたい iOS/iPadOS との &quot;役割分担&quot; - 基本編</title>
-    <updated>2026-12-17T07:52:07.642Z</updated>
+    <updated>2026-12-17T07:59:54.540Z</updated>
   </entry>
   <entry>
     <author>
@@ -192,7 +192,7 @@
 <p>Intune も年々進化を続けており、Windows Update に関連するポリシーもずいぶんと種類が増えてきました。「更新リング」「設定カタログ」「機能更新プログラム ポリシー」「品質更新プログラ]]>
     </summary>
     <title>Intune で Windows Update を管理するポリシーの使い分け</title>
-    <updated>2026-12-17T07:52:07.640Z</updated>
+    <updated>2026-12-17T07:59:54.539Z</updated>
   </entry>
   <entry>
     <author>
@@ -211,7 +211,7 @@
 <p>以前の記事では、Intune と Windows の “役割分担” という視点から、設定 (CSP) の配布を例にトラブルシューティングの基本的な考え方をご紹介しました。今回はその Win32 アプリ]]>
     </summary>
     <title>Intune のトラブル解決が早くなる。知っておきたい &quot;役割分担&quot; - Win32 アプリ編</title>
-    <updated>2026-12-17T07:52:07.639Z</updated>
+    <updated>2026-12-17T07:59:54.538Z</updated>
   </entry>
   <entry>
     <author>
@@ -230,7 +230,7 @@
 <p>オンプレミスの Active Directory を、これまで利用されてきた多くのお客様がまず直面されるのが「グループ ポリシー (GPO) での設定項目を、Intune ではどう設定すればよいのか？]]>
     </summary>
     <title>グループ ポリシーに対応する Intune の設定を見つける方法</title>
-    <updated>2026-12-17T07:52:07.636Z</updated>
+    <updated>2026-12-17T07:59:54.536Z</updated>
   </entry>
   <entry>
     <author>
@@ -249,7 +249,7 @@
 <p>これらのポイントを事前にご理解]]>
     </summary>
     <title>Android デバイスを Intune で管理する際に押さえておきたいポイント</title>
-    <updated>2026-12-17T07:52:07.636Z</updated>
+    <updated>2026-12-17T07:59:54.536Z</updated>
   </entry>
   <entry>
     <author>
@@ -268,7 +268,7 @@
 <p>Intune を使うことで、社内の業務アプリや作成したスクリプト等を Win32 アプリとして、各デバイスへ配信することが出来ます。一方で、いざ配布を始めてみると「手元では問題なくインストールできたの]]>
     </summary>
     <title>意外と見落としがち？Intune で Win32 アプリを配布する前に確認しておきたいポイント</title>
-    <updated>2026-12-17T07:52:07.636Z</updated>
+    <updated>2026-12-17T07:59:54.536Z</updated>
   </entry>
   <entry>
     <author>
@@ -287,6 +287,6 @@
 <p>日々 Intune を活用してデバイス管理を進めていただき、ありがとうございます。今回は、Intune を運用されている皆さまにぜひ知っておいていただきたい「Intune と Windows の役割分]]>
     </summary>
     <title>Intune のトラブル解決が早くなる。知っておきたい Windows との &quot;役割分担&quot; - 基本編</title>
-    <updated>2026-12-17T07:52:07.635Z</updated>
+    <updated>2026-12-17T07:59:54.535Z</updated>
   </entry>
 </feed>
